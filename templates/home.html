@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Home Page</h1>
+    </div>
+    <a href="{% url "account_change_password" %}">Change_password</a>
+    <div class="container"> 
+        <form action="{% url "account_logout" %}" method="post">
+            {% csrf_token %}
+            <input type="submit" value="Log out">
+        </form>
+    </div>
+</body>
+</html>
